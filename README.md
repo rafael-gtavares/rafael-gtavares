@@ -1,50 +1,84 @@
-# Olá, eu sou o Rafael Tavares! 👋
+# Rafael Tavares
 
-### Desenvolvedor Full Stack em Formação | Estudante de Informática no CEFET/RJ
+**Desenvolvedor Full Stack Júnior** &nbsp;·&nbsp; JavaScript, React.js, Node.js e MongoDB
 
-Estudante do último ano no **CEFET/RJ**, focado na criação de interfaces eficientes e soluções estruturadas. Minha base técnica é forjada em disciplina rigorosa e projetos práticos que exigem domínio de lógica, bancos de dados e versionamento de código.
+Trabalho com desenvolvimento web de ponta a ponta: interface, API, banco de dados e deploy. Me formei no Ensino Médio integrado ao Técnico em Informática do CEFET/RJ e hoje desenvolvo aplicações completas no ecossistema JavaScript — uma delas já em produção, usada por professores e alunos.
 
----
+Também me interesso por segurança da informação, e isso aparece no código: validação no servidor, controle de acesso por papéis, rate limiting e proteção contra injeção NoSQL.
 
-### 🚀 O que eu faço
+<br>
 
-* **Front-end:** Criação de interfaces responsivas e otimizadas com **HTML5, CSS3 e JavaScript Vanilla**, focando sempre em performance e experiência do usuário.
-* **Back-end:** Expandindo conhecimentos em **Python e Flask**, focado na construção de APIs e na integração eficiente entre a lógica do servidor e bancos de dados.
-* **Bancos de Dados:** Domínio completo de **SQL (PostgreSQL)** — da modelagem/normalização à implementação — e expandindo conhecimentos em **NoSQL (MongoDB)**.
-* **DevOps & Ferramentas:** Uso diário de **Linux** e versionamento profissional com **Git/GitHub**.
+## Stack principal
 
----
+<img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,tailwind" alt="JavaScript, React, Node.js, Express, MongoDB e Tailwind CSS" height="44">
 
-### 🛠️ Tecnologias e Ferramentas
+É com essas tecnologias que construí os projetos abaixo.
 
-#### 💻 Front-end
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) &nbsp; ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) &nbsp; ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+**Também já estudei e usei**
 
-#### ⚙️ Back-end & Bancos de Dados
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) &nbsp; ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) &nbsp; ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) &nbsp; ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,py,flask,java,postgres" alt="HTML5, CSS3, Python, Flask, Java e PostgreSQL" height="32">
 
-#### 🛠️ Ferramentas & SO
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) &nbsp; ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) &nbsp; ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+**Ferramentas e deploy**
 
----
+![Git](https://img.shields.io/badge/Git-2A9D8F?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-2A9D8F?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-2A9D8F?style=flat-square&logo=linux&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-2A9D8F?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-2A9D8F?style=flat-square&logo=render&logoColor=white)
+![MongoDB Atlas](https://img.shields.io/badge/MongoDB_Atlas-2A9D8F?style=flat-square&logo=mongodb&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-2A9D8F?style=flat-square&logo=cloudinary&logoColor=white)
 
-### 🏆 Destaque Técnico: Projeto Bosque Digital
-Desenvolvido em colaboração com uma equipe multidisciplinar para a **SEPEX**, este projeto consiste em uma plataforma de catalogação botânica via QR Code. 
+<br>
 
-Minhas principais contribuições no time foram:
-* **Desenvolvimento Frontend:** Criação da interface completa e responsiva, com foco em usabilidade e integração/consumo de APIs.
-* **Dados:** Atuação direta na modelagem e implementação do banco de dados PostgreSQL.
-* **Infraestrutura:** Responsável pela configuração e processo de deploy da aplicação.
+## Projetos
 
-Atualmente, foco na evolução do projeto, planejando novas funcionalidades de geolocalização e uma repaginação geral da interface.
+### Portal Telecom nas Escolas
 
----
+Plataforma do CEFET/RJ para divulgar e gerenciar cursos e eventos gratuitos de Telecomunicações oferecidos a estudantes de outras instituições. **Está em produção** e sigo trabalhando em melhorias e novas funcionalidades.
 
-### 📫 Onde me encontrar
+Desenvolvi o projeto em dupla e fiquei responsável por grande parte da implementação, tanto no front-end quanto no back-end.
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-gtavares) 
-[![Portfólio](https://img.shields.io/badge/PORTFOLIO-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://portfolio-rafael-tavares.netlify.app/)
-[![WhatsApp](https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/21974811883)
-[![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafael.tavares.informatica@gmail.com)
+- Autenticação com JWT (access e refresh token), verificação de e-mail e recuperação de senha
+- Quatro níveis de acesso — aluno, professor, admin e superadmin — validados na API e refletidos na interface
+- API REST para cursos, inscrições, fila de espera, pré-requisitos e conflitos de horário
+- Gerenciamento de usuários, escolas, materiais, avaliações e certificados em PDF
+- Upload de arquivos com Cloudinary e e-mails transacionais com Brevo
+- Painel com métricas e gráficos para professores e administradores
 
-*"Código não é apenas sobre resolver problemas, é sobre construir soluções que escalam e geram valor real."*
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,tailwind" alt="React, Node.js, Express, MongoDB e Tailwind CSS" height="28">
+  &nbsp;&nbsp;<a href="https://cefet-telecom.vercel.app/">Acessar a plataforma</a> &nbsp;·&nbsp; código privado
+</p>
+
+<br>
+
+### JW Joalheria
+
+Loja virtual para uma joalheria autoral que vende peças sob encomenda. É um projeto para cliente real, com regras de negócio de verdade: estoque, pedidos, frete e pagamento. Desenvolvi sozinho o front-end e o back-end, e o site está em fase final antes do lançamento.
+
+- Catálogo com filtros e busca, página de produto com galeria e carrinho salvo por conta
+- Cálculo de frete integrado à API dos Correios, feito no servidor a partir dos dados do banco
+- Pagamento com Mercado Pago e confirmação por webhook com verificação de assinatura
+- Login com Firebase Authentication e acesso administrativo restrito por custom claim
+- Painel administrativo de estoque (com upload de fotos), pedidos, avaliações e vendas
+- Testes automatizados da API com Vitest, Supertest e MongoDB em memória
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb,tailwind,firebase,vitest" alt="React, Vite, Node.js, Express, MongoDB, Tailwind CSS, Firebase e Vitest" height="28">
+  &nbsp;&nbsp;<a href="https://jw-joalheria1.vercel.app/">Ver prévia</a> &nbsp;·&nbsp; código privado
+</p>
+
+<br>
+
+## No GitHub
+
+<p>
+  <img src="./profile/stats.svg" alt="Atividade no GitHub" height="150">
+  <img src="./profile/top-langs.svg" alt="Linguagens mais usadas" height="150">
+</p>
+
+<br>
+
+## Contato
+
+[Portfólio](https://portfolio-rafael-tavares.netlify.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/rafael-gtavares) &nbsp;·&nbsp; [rafael.tavares.informatica@gmail.com](mailto:rafael.tavares.informatica@gmail.com)
