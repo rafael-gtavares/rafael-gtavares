@@ -1,8 +1,8 @@
 # Rafael Tavares
 
-### Desenvolvedor Full Stack Júnior | JavaScript, React.js, Node.js e MongoDB
+### Desenvolvedor Full Stack Júnior | JavaScript, React.js, Node.js, Express.js e MongoDB
 
-Trabalho com desenvolvimento web de ponta a ponta: interface, API, banco de dados e deploy. Me formei no Ensino Médio integrado ao Técnico em Informática do **CEFET/RJ** e hoje desenvolvo aplicações completas no ecossistema JavaScript — uma delas já em produção, usada por professores e alunos.
+Trabalho com desenvolvimento web de ponta a ponta: interface, API, banco de dados e deploy. Me formei no Ensino Médio integrado ao Técnico em Informática do **CEFET/RJ** (atual UFCI/RJ) e hoje desenvolvo aplicações completas no ecossistema JavaScript — uma delas já em produção, usada por professores e alunos.
 
 Também me interesso por **segurança da informação**, e isso aparece no código: validação no servidor, controle de acesso por papéis, rate limiting e proteção contra injeção NoSQL.
 
